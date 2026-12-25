@@ -1,0 +1,3 @@
+# For GitHub's web hosting: the website is only the game page. The installer stays off it.
+title: Ossumourne
+exclude: [Ossumourne.exe]
